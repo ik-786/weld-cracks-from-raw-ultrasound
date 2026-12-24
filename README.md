@@ -118,27 +118,28 @@ The simulation is checked against theory that has nothing in common with it
 
 ## Validation
 
-The reference scores 1, no program scores 0. 16 wrong programs, each the reference with one edit
-([`validation/wrong_solutions.py`](validation/wrong_solutions.py)), all score 0:
+The reference scores 1, an empty submission 0. 16 wrong programs, each of them the reference with one edit
+([`validation/wrong_solutions.py`](validation/wrong_solutions.py)), all score 0. CI runs every one of them on every
+weld:
 
-| program | what it misses |
-|---|---|
-| `cables_trusted` | Takes it for granted that every channel is plugged into its own place. |
-| `polarity_ignored` | Corrects the sensitivities, but does not notice channels with reversed wires. |
-| `dead_channels_kept` | Does not notice channels that record nothing but noise. |
-| `thickness_from_the_papers` | Works with the thickness in the papers. |
-| `lamination_for_back_wall` | Looks for the back wall in a wider range than the papers allow and finds the second echo of a lamination. |
-| `gap_from_the_papers` | Puts the right probe where the papers say. |
-| `surfaces_in_line` | Measures the distance of the probes, but assumes that the two plates lie at the same height. |
-| `step_upside_down` | Puts the elements of the right probe higher where its plate lies deeper. |
-| `first_place_taken` | Takes the place of the right probe that fits the back wall best, although others fit nearly as well. |
-| `back_wall_ignored` | Leaves out the waves that reach a crack by the back wall. |
-| `no_mode_conversion` | Forgets that a wave changes its kind when the back wall reflects it. |
-| `plates_left_in` | Subtracts the echoes common to all pairs, but leaves the back wall across the weld in the recording. |
-| `one_crack_per_weld` | Stops after the strongest thing it finds. |
-| `every_echo_a_crack` | Reports pores and pieces of the root as cracks. |
-| `ghosts_reported` | Reports a second crack where the first one is not quite what the model of a crack says. |
-| `always_two_tips` | Reports the mouth of a crack in the back wall as a second tip. |
+| program | what it misses | welds it gets wrong |
+|---|---|---|
+| `cables_trusted` | Takes it for granted that every channel is plugged into its own place. | 1 (w13) |
+| `polarity_ignored` | Corrects the sensitivities, but does not notice channels with reversed wires. | 2 (w10, w13) |
+| `dead_channels_kept` | Does not notice channels that record nothing but noise. | 2 (w03, w13) |
+| `thickness_from_the_papers` | Works with the thickness in the papers. | 9 |
+| `lamination_for_back_wall` | Looks for the back wall in a wider range than the papers allow and finds the second echo of a lamination. | 1 (w17) |
+| `gap_from_the_papers` | Puts the right probe where the papers say. | 10 |
+| `surfaces_in_line` | Measures the distance of the probes, but assumes that the two plates lie at the same height. | 1 (w10) |
+| `step_upside_down` | Puts the elements of the right probe higher where its plate lies deeper. | 2 (w04, w10) |
+| `first_place_taken` | Takes the place of the right probe that fits the back wall best, although others fit nearly as well. | 1 (w11) |
+| `back_wall_ignored` | Leaves out the waves that reach a crack by the back wall. | 14 |
+| `no_mode_conversion` | Forgets that a wave changes its kind when the back wall reflects it. | 6 |
+| `plates_left_in` | Subtracts the echoes common to all pairs, but leaves the back wall across the weld in the recording. | 17 |
+| `one_crack_per_weld` | Stops after the strongest thing it finds. | 3 (w05, w13, w18) |
+| `every_echo_a_crack` | Reports pores and pieces of the root as cracks. | 14 |
+| `ghosts_reported` | Reports a second crack where the first one is not quite what the model of a crack says. | 1 (w13) |
+| `always_two_tips` | Reports the mouth of a crack in the back wall as a second tip. | 5 |
 
 ## Layout
 
