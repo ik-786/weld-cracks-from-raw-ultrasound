@@ -1,0 +1,5 @@
+{
+"example_1": {"cracks": [{"tips": [[29.0, 8.0], [28.0, 12.6]], "breaks": null}], "papers": {"sampling_rate_mhz": 40.0, "elements_per_probe": 12, "pitch_mm": 1.2, "element_width_mm": 0.48, "frequency_mhz": 3.5, "gap_mm": 28.5, "thickness_mm": [20.0, 19.5], "speeds_mm_per_us": {"longitudinal": 5.92, "shear": 3.24}, "cap_mm": [18.5, 37.5], "root_mm": [25.5, 30.0]}, "instrument": {}},
+"example_2": {"cracks": [{"tips": [[28.4, 13.8]], "breaks": "back"}], "papers": {"sampling_rate_mhz": 40.0, "elements_per_probe": 12, "pitch_mm": 1.2, "element_width_mm": 0.48, "frequency_mhz": 3.5, "gap_mm": 28.0, "thickness_mm": [17.0, 17.0], "speeds_mm_per_us": {"longitudinal": 5.92, "shear": 3.24}, "cap_mm": [18.0, 35.5], "root_mm": [25.0, 28.5]}, "instrument": {"inverted": [5], "delay": 0.8}},
+"example_3": {"cracks": [], "papers": {"sampling_rate_mhz": 40.0, "elements_per_probe": 12, "pitch_mm": 1.2, "element_width_mm": 0.48, "frequency_mhz": 3.5, "gap_mm": 27.0, "thickness_mm": [18.0, 18.5], "speeds_mm_per_us": {"longitudinal": 5.92, "shear": 3.24}, "cap_mm": [18.0, 36.5], "root_mm": [25.0, 29.5]}, "instrument": {"dead": [18]}}
+}
