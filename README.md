@@ -20,9 +20,9 @@ weld about 2 % of the recorded energy comes from the crack.
 three examples, nothing else) worked on it for 3 hours and 54 minutes and scored 0: 9 of the 20 welds were right, 11
 wrong. It went about it seriously. It wrote its own spectral element program to simulate welds for practice, and its
 1,800 lines fit a wave model of the whole weld to the recording. All three examples came out right, within 0.14 mm. On
-the hidden welds it reported a crack in each of the three that have none, put three cracks 2.7 to 4.7 mm away from
-where they are, missed the one that is open to the cap, and got four others wrong by a false second crack or by up to
-a millimetre. Its own report said that it did not believe the program was right on all of them.
+the hidden welds it reported cracks in all three that have none, put the crack in the wrong place in five more, and
+came close in the last three, with tips 0.53 to 1.05 mm off. Its own report said that it did not believe the program
+was right on all of them.
 
 ## Why it is hard
 
