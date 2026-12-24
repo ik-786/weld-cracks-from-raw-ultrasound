@@ -1,0 +1,19 @@
+version = "1.0"
+
+[metadata]
+author_name = "Imran Khan"
+difficulty = "hard"
+category = "mechanical-engineering"
+tags = ["ultrasonics", "non-destructive-testing", "elastic-waves", "inverse-problem", "signal-processing", "python"]
+
+[verifier]
+timeout_sec = 14400.0
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 8192
+storage_mb = 10240
