@@ -150,6 +150,7 @@ def record(weld: Weld, probes: Probes, length: float | None = None, processes=2,
     model = Model(weld, probes)
     signal = pulse(model.section.dt, length or duration(weld, probes), probes.frequency, probes.bandwidth)
     jobs = [(model, i, signal, every) for i in (range(len(probes.x)) if shots is None else shots)]
+    wave.library()  # compiled once, before the processes start
     with Pool(processes) as pool:
         out = pool.map(_shot, jobs, chunksize=1)
     return np.array(out), model.section.dt * every, 1.4 / probes.frequency

@@ -1,6 +1,7 @@
 """Builds wave.c and runs it: a solid section with voids, sources and receivers on its surface."""
 import ctypes
 import hashlib
+import os
 import subprocess
 import tempfile
 from pathlib import Path
@@ -18,7 +19,7 @@ def library():
         tag = hashlib.sha256(source.read_bytes()).hexdigest()[:12]
         target = Path(tempfile.gettempdir()) / f"wave_{tag}.so"
         if not target.exists():
-            part = target.with_suffix(f".{id(source)}")
+            part = target.with_suffix(f".{os.getpid()}")
             subprocess.run(["gcc", "-O3", "-march=native", "-ffast-math", "-mprefer-vector-width=512", "-shared", "-fPIC", "-o", str(part), str(source)], check=True)
             part.replace(target)
         _lib = ctypes.CDLL(str(target))
